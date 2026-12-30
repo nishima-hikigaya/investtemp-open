@@ -1,6 +1,6 @@
 # 投资温度计 InvestTemp° — 全部 73 项官方公开底层指标目录
 
-本文档与 [investtemp.com/indicators/](https://investtemp.com/indicators/) 同源生成（最新数据快照：`2026-12-30`）。所有指标均来自公开官方或复权市场数据源，点击在线详情页可直接导出完整 20 年 CSV 历史序列并配合 [`verify_thermometer.py`](../verify_thermometer.py) 独立复算。
+本文档与 [investtemp.com/indicators/](https://investtemp.com/indicators/) 同源生成（最新数据快照：`2026-12-30`）。所有指标均来自公开官方或复权市场数据源，点击在线详情页可直接导出完整 20 年 CSV 历史序列，并对照 [白盒估值方法论](./METHODOLOGY.md) 独立复核。
 
 | # | 指标名称（中文 / 英文） | 维度 | 频率 | 上游官方源与代码 | 在线详情与 CSV 下载 |
 | :---: | :--- | :--- | :---: | :--- | :--- |
